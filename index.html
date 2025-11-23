@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Interactive Quiz</title>
+
+  <!-- LINK CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg"></div>
+
+  <main class="wrap" role="main">
+    <div class="card" aria-labelledby="appTitle">
+     
+
+      <!-- START -->
+      <section id="startScreen" class="view start-screen" aria-hidden="false">
+        <div class="start-content">
+          <h2>Ready to shine?</h2>
+          <p>Try this short quiz. Beautiful animations and neon glass style — just for you.</p>
+          <div class="start-actions">
+            <button id="startBtn" class="btn primary">Start Quiz</button>
+            <button id="themeBtn" class="btn ghost">Toggle Accent</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUIZ -->
+      <section id="quiz" class="view quiz" aria-hidden="true">
+        <div class="meta">
+          <div class="left-meta">
+            <div class="qcount">Question <span id="currentNum">1</span> / <span id="totalNum">7</span></div>
+            <div class="progress">
+              <div id="progressBar" class="progress-fill" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="right-meta">
+            <div id="timer" class="timer">02:00</div>
+          </div>
+        </div>
+
+        <article id="questionBox" class="question-box" aria-live="polite">
+          <h3 id="qText" class="q-text">Question text</h3>
+          <div id="optionsList" class="options"></div>
+        </article>
+
+        <div class="controls">
+          <button id="prevBtn" class="btn ghost">Previous</button>
+          <button id="nextBtn" class="btn">Next</button>
+          <button id="submitBtn" class="btn success">Submit</button>
+        </div>
+      </section>
+
+      <!-- RESULT -->
+      <section id="result" class="view result" aria-hidden="true">
+        <div class="result-inner">
+          <h2>Result</h2>
+          <div id="scoreText" class="score-big">0 / 7</div>
+          <p id="message" class="message">Nice effort!</p>
+          <div class="result-actions">
+            <button id="restartBtn" class="btn">Restart</button>
+            <button id="reviewBtn" class="btn ghost">Review Answers</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="card-footer">
+        <p>Made with ♥ by Mousa Wazir</p>
+      </footer>
+    </div>
+  </main>
+
+  <!-- LINK JS -->
+  <script src="script.js"></script>
+</body>
+</html>
